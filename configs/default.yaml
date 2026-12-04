@@ -1,0 +1,16 @@
+seed: 7
+n_groups: 48
+n_features: 64
+flips_per_variant: 4
+similarity_flips: [2, 4, 8]
+train_fraction: 0.70
+validation_fraction: 0.15
+epochs: 12
+batch_size: 16
+learning_rate: 0.01
+hidden_sizes: [64, 96]
+sparsity_levels: [0.05, 0.10]
+noise_levels: [0.0, 0.10, 0.20, 0.30]
+memory_loads: [2, 4, 7]
+retrieval_iterations: 20
+loss: bce

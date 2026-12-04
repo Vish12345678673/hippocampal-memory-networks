@@ -1,0 +1,200 @@
+{
+  "experiment_id": "test_run_flips4",
+  "timestamp_utc": "2026-12-04T17:24:42.648582+00:00",
+  "seed": 5,
+  "config": {
+    "seed": 5,
+    "n_groups": 20,
+    "n_features": 16,
+    "flips_per_variant": 4,
+    "similarity_flips": [
+      4
+    ],
+    "train_fraction": 0.7,
+    "validation_fraction": 0.15,
+    "epochs": 2,
+    "batch_size": 8,
+    "learning_rate": 0.02,
+    "hidden_sizes": [
+      12
+    ],
+    "sparsity_levels": [
+      0.25
+    ],
+    "noise_levels": [
+      0.0,
+      0.25
+    ],
+    "memory_loads": [
+      2,
+      3
+    ],
+    "retrieval_iterations": 8,
+    "loss": "bce"
+  },
+  "software_versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "torch": "2.15.0+cpu",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.9.1",
+    "streamlit": "1.68.0"
+  },
+  "split_sizes": {
+    "train": 28,
+    "validation": 6,
+    "test": 6
+  },
+  "related_test_pairs": 3,
+  "unrelated_test_pairs": 3,
+  "training_history": [
+    {
+      "model": "dense",
+      "hidden_dim": 12,
+      "history": {
+        "train_loss": [
+          0.6872709478650775,
+          0.6464544534683228
+        ],
+        "validation_loss": [
+          0.6905407905578613,
+          0.6590264439582825
+        ]
+      }
+    },
+    {
+      "model": "dg_sparse",
+      "hidden_dim": 12,
+      "sparsity": 0.25,
+      "history": {
+        "train_loss": [
+          0.6954893640109471,
+          0.6654843262263707
+        ],
+        "validation_loss": [
+          0.6807435154914856,
+          0.6600422263145447
+        ]
+      }
+    }
+  ],
+  "model_comparison": [
+    {
+      "similarity_flips": 4,
+      "model": "Original input",
+      "hidden_dim": null,
+      "related_pair_count": 3,
+      "mean_input_cosine_similarity": 0.7311252243246882,
+      "mean_encoded_cosine_similarity": 0.7311252243246882,
+      "separation_gain": 0.0,
+      "mean_input_hamming_distance": 4.0,
+      "mean_representation_overlap": 0.5703703703703703,
+      "activation_ratio": 0.4583333333333333,
+      "target_sparsity": null,
+      "unrelated_pair_count": 3,
+      "mean_unrelated_input_cosine_similarity": 0.5515668461264173,
+      "mean_unrelated_encoded_cosine_similarity": 0.5515668461264173,
+      "unrelated_separation_gain": 0.0,
+      "reconstruction_mse": 0.0
+    },
+    {
+      "similarity_flips": 4,
+      "model": "Dense AE (12)",
+      "hidden_dim": 12,
+      "related_pair_count": 3,
+      "mean_input_cosine_similarity": 0.7311252243246882,
+      "mean_encoded_cosine_similarity": 0.8190656428890309,
+      "separation_gain": -0.08794041856434276,
+      "mean_input_hamming_distance": 4.0,
+      "mean_representation_overlap": 0.8007575757575758,
+      "activation_ratio": 0.7222222222222222,
+      "target_sparsity": null,
+      "unrelated_pair_count": 3,
+      "mean_unrelated_input_cosine_similarity": 0.5515668461264173,
+      "mean_unrelated_encoded_cosine_similarity": 0.7320577074866262,
+      "unrelated_separation_gain": -0.18049086136020898,
+      "reconstruction_mse": 0.2596670004029286
+    },
+    {
+      "similarity_flips": 4,
+      "model": "DG Sparse (12, 25%)",
+      "hidden_dim": 12,
+      "related_pair_count": 3,
+      "mean_input_cosine_similarity": 0.7311252243246882,
+      "mean_encoded_cosine_similarity": 0.8712029574142109,
+      "separation_gain": -0.14007773308952276,
+      "mean_input_hamming_distance": 4.0,
+      "mean_representation_overlap": 0.6666666666666666,
+      "activation_ratio": 0.25,
+      "target_sparsity": 0.25,
+      "unrelated_pair_count": 3,
+      "mean_unrelated_input_cosine_similarity": 0.5515668461264173,
+      "mean_unrelated_encoded_cosine_similarity": 0.7425927441420667,
+      "unrelated_separation_gain": -0.1910258980156494,
+      "reconstruction_mse": 0.22989208487483034
+    }
+  ],
+  "memory_retrieval": [
+    {
+      "hidden_dim": 12,
+      "similarity_flips": 4,
+      "target_sparsity": 0.25,
+      "memory_load": 2,
+      "memory_count": 2,
+      "noise_fraction": 0.0,
+      "representation_width": 4,
+      "hopfield_bit_accuracy": 1.0,
+      "hopfield_exact_rate": 1.0,
+      "hopfield_hamming_before": 0.0,
+      "hopfield_hamming_after": 0.0,
+      "nearest_bit_accuracy": 1.0,
+      "nearest_exact_rate": 1.0
+    },
+    {
+      "hidden_dim": 12,
+      "similarity_flips": 4,
+      "target_sparsity": 0.25,
+      "memory_load": 2,
+      "memory_count": 2,
+      "noise_fraction": 0.25,
+      "representation_width": 4,
+      "hopfield_bit_accuracy": 1.0,
+      "hopfield_exact_rate": 1.0,
+      "hopfield_hamming_before": 1.0,
+      "hopfield_hamming_after": 0.0,
+      "nearest_bit_accuracy": 1.0,
+      "nearest_exact_rate": 1.0
+    },
+    {
+      "hidden_dim": 12,
+      "similarity_flips": 4,
+      "target_sparsity": 0.25,
+      "memory_load": 3,
+      "memory_count": 3,
+      "noise_fraction": 0.0,
+      "representation_width": 5,
+      "hopfield_bit_accuracy": 0.8666666666666667,
+      "hopfield_exact_rate": 0.3333333333333333,
+      "hopfield_hamming_before": 0.0,
+      "hopfield_hamming_after": 0.6666666666666666,
+      "nearest_bit_accuracy": 1.0,
+      "nearest_exact_rate": 1.0
+    },
+    {
+      "hidden_dim": 12,
+      "similarity_flips": 4,
+      "target_sparsity": 0.25,
+      "memory_load": 3,
+      "memory_count": 3,
+      "noise_fraction": 0.25,
+      "representation_width": 5,
+      "hopfield_bit_accuracy": 0.8666666666666667,
+      "hopfield_exact_rate": 0.3333333333333333,
+      "hopfield_hamming_before": 1.0,
+      "hopfield_hamming_after": 0.6666666666666666,
+      "nearest_bit_accuracy": 0.8666666666666667,
+      "nearest_exact_rate": 0.6666666666666666
+    }
+  ],
+  "scientific_note": "Synthetic computational outputs; not experimental neuroscience evidence."
+}
