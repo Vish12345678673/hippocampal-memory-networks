@@ -12,3 +12,21 @@ outputs/graphs/*.png
 outputs/results/*.csv
 outputs/results/*.json
 .streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Generated checkpoints and temporary experiments
+outputs/checkpoints/
+outputs/test_tmp/
+
+# Temporary files
+*.log
+*.tmp

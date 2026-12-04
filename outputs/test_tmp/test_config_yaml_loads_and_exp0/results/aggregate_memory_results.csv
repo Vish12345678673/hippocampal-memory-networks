@@ -1,9 +1,0 @@
-hidden_dim,similarity_flips,target_sparsity,memory_load,memory_count,noise_fraction,representation_width,hopfield_bit_accuracy,hopfield_exact_rate,hopfield_hamming_before,hopfield_hamming_after,nearest_bit_accuracy,nearest_exact_rate,experiment_id,seed
-12,2,0.25,2,2,0.0,4,1.0,1.0,0.0,0.0,1.0,1.0,test_run_flips2,5
-12,2,0.25,2,2,0.25,4,1.0,1.0,1.0,0.0,1.0,1.0,test_run_flips2,5
-12,2,0.25,3,3,0.0,4,0.8333333333333334,0.3333333333333333,0.0,0.6666666666666666,1.0,1.0,test_run_flips2,5
-12,2,0.25,3,3,0.25,4,0.6666666666666666,0.3333333333333333,1.0,1.3333333333333333,1.0,1.0,test_run_flips2,5
-12,4,0.25,2,2,0.0,4,1.0,1.0,0.0,0.0,1.0,1.0,test_run_flips4,5
-12,4,0.25,2,2,0.25,4,1.0,1.0,1.0,0.0,1.0,1.0,test_run_flips4,5
-12,4,0.25,3,3,0.0,5,0.8666666666666667,0.3333333333333333,0.0,0.6666666666666666,1.0,1.0,test_run_flips4,5
-12,4,0.25,3,3,0.25,5,0.8666666666666667,0.3333333333333333,1.0,0.6666666666666666,0.8666666666666667,0.6666666666666666,test_run_flips4,5
